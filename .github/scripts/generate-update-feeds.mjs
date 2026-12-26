@@ -44,7 +44,7 @@ import path from 'node:path'
  * overrides it, which is what lets the CI publish the artifact it actually
  * built without this file being edited for every release.
  */
-const VERSION = process.env.RELEASE_VERSION || '2.0.4'
+const VERSION = process.env.RELEASE_VERSION || '2.0.5'
 const CHANNEL = 'stable'
 // electron-updater's default channel name. A client that does not pin one
 // asks for `latest.yml`; publishing it costs one file per platform.
