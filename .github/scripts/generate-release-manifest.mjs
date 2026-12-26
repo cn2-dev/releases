@@ -26,7 +26,7 @@ import path from 'node:path'
  * overrides it, which is what lets the CI publish the artifact it actually
  * built without this file being edited for every release.
  */
-const VERSION = process.env.RELEASE_VERSION || '2.0.4'
+const VERSION = process.env.RELEASE_VERSION || '2.0.5'
 const RELEASE_DOWNLOAD_BASE = 'https://github.com/cn2-dev/open-verse-releases/releases/download'
 const RELEASE_NOTES =
   'OPEN-VERSE v2.0.4 - the Windows package wears its own name\n\n' +
