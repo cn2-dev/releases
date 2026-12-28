@@ -22,7 +22,7 @@ import path from 'node:path'
  * overrides it, which is what lets the CI publish the artifact it actually
  * built without this file being edited for every release.
  */
-const VERSION = process.env.RELEASE_VERSION || '2.0.4'
+const VERSION = process.env.RELEASE_VERSION || '2.0.6'
 
 const dir = process.argv[2] || process.cwd()
 

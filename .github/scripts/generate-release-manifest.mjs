@@ -26,21 +26,15 @@ import path from 'node:path'
  * overrides it, which is what lets the CI publish the artifact it actually
  * built without this file being edited for every release.
  */
-const VERSION = process.env.RELEASE_VERSION || '2.0.5'
+const VERSION = process.env.RELEASE_VERSION || '2.0.6'
 const RELEASE_DOWNLOAD_BASE = 'https://github.com/cn2-dev/open-verse-releases/releases/download'
 const RELEASE_NOTES =
-  'OPEN-VERSE v2.0.4 - the Windows package wears its own name\n\n' +
-  '- The Windows installer now installs as OPEN-VERSE: the executable is OPEN-VERSE.exe,\n' +
-  '  and the Start menu and desktop entries are named OPEN-VERSE and carry the real\n' +
-  '  OPEN-VERSE artwork instead of the stock Electron icon\n' +
-  '- The package identity is checked while the build runs: a package whose product name,\n' +
-  '  app id, executable, shortcut name or Windows icon is not the OPEN-VERSE one refuses\n' +
-  '  to be built, so a mis-branded installer cannot ship\n' +
-  '- The splash names CN2 in every locale: the boot line reads INITIALIZING CN2...\n' +
-  '- The OpenCode pairing server (opencode_server) ships with the desktop: GET /health\n' +
-  '  and GET /pair are the endpoints the QR companion talks to\n' +
-  `- Version bump to ${VERSION}\n\n` +
-  `Windows ships v${VERSION}; macOS, Linux and Android keep their v2.0.3 builds.\n` +
+  `OPEN-VERSE v${VERSION} - all platforms on the same version\n\n` +
+  '- Windows, macOS and Linux desktop installers carry the bundled agent payload\n' +
+  '- Google Sign-In fixed: desktop exchanges the authorization code through the\n' +
+  '  OPEN-VERSE serverless endpoint, which adds the client secret server-side\n' +
+  '- Android APK ships as the mobile companion\n' +
+  '- Updater feeds and SHA256SUMS.txt describe the same release assets\n\n' +
   'SHA256: see SHA256SUMS.txt'
 
 const dir = process.argv[2] || process.cwd()
