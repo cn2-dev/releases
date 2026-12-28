@@ -70,7 +70,8 @@ const assets = {
   windows: [`OPEN-VERSE-${VERSION}-win64-setup.exe`],
   macos: [`OPEN-VERSE-${VERSION}-arm64.dmg`, 'OPEN-VERSE-2.0.3-arm64.dmg', 'OPEN-VERSE-2.0.0-arm64.dmg'],
   linux: [`OPEN-VERSE-${VERSION}.AppImage`, 'OPEN-VERSE-2.0.3.AppImage', 'OPEN-VERSE-2.0.0.AppImage'],
-  android: [`OPEN-VERSE-${VERSION}.apk`, 'OPEN-VERSE-2.0.3.apk']
+  android: [`OPEN-VERSE-${VERSION}.apk`, 'OPEN-VERSE-2.0.3.apk'],
+  ios: [`OPEN-VERSE-${VERSION}-ios-unsigned.ipa`]
 }
 
 const platforms = {}
